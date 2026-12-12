@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "best_params": {
+    "max_depth": 6,
+    "min_samples_leaf": 10
+  },
+  "trees_used": 877,
+  "comparison": {
+    "Predict the average": {
+      "cv_r2": -0.00065650247825495,
+      "cv_rmse": 17.013533154069492
+    },
+    "Linear regression": {
+      "cv_r2": 0.9283197823632806,
+      "cv_rmse": 4.55244403734069
+    },
+    "Boosting, default settings": {
+      "cv_r2": 0.9476090166997405,
+      "cv_rmse": 3.891627375503962
+    },
+    "Random forest": {
+      "cv_r2": 0.9593931660187243,
+      "cv_rmse": 3.4245159629292687
+    },
+    "Boosting, tuned": {
+      "cv_r2": 0.9641665962509253,
+      "cv_rmse": 3.217238635662622
+    }
+  },
+  "train": {
+    "r2": 0.9858188302568177,
+    "rmse": 2.0258437913927825,
+    "mae": 1.4468857361278487
+  },
+  "cv_train_r2": 0.9844856060865224,
+  "test": {
+    "r2": 0.9643082498371102,
+    "rmse": 3.2387634191968417,
+    "mae": 2.271869945752819
+  },
+  "rows": 9527,
+  "test_rows": 1906,
+  "mean_output": 454.3359095203106,
+  "feature_stats": {
+    "temperature": {
+      "min": 1.81,
+      "max": 37.11,
+      "median": 20.35
+    },
+    "exhaust_vacuum": {
+      "min": 25.36,
+      "max": 81.56,
+      "median": 52.08
+    },
+    "pressure": {
+      "min": 992.89,
+      "max": 1033.3,
+      "median": 1012.92
+    },
+    "humidity": {
+      "min": 25.56,
+      "max": 100.16,
+      "median": 75.0
+    }
+  }
+}
